@@ -187,7 +187,7 @@ public class TrimEffects {
             if (type.equals(desired)) {
                 if (current == null || current.getDuration() >= 0 || current.getAmplifier() != amplifier) {
                     // ambiant = true, particules = false, icône = true
-                    p.addPotionEffect(new PotionEffect(type, PotionEffect.-1, amplifier, true, false, true));
+                    p.addPotionEffect(new PotionEffect(type, -1, amplifier, true, false, true));
                 }
             } else if (current != null && current.getDuration() < 0) {
                 p.removePotionEffect(type);
