@@ -103,7 +103,7 @@ public class TrimEffects {
         for (Player p : Bukkit.getOnlinePlayers()) {
             for (PotionEffectType type : managed) {
                 PotionEffect current = p.getPotionEffect(type);
-                if (current != null && current.hasInfiniteDuration()) {
+                if (current != null && current.getDuration() < 0) {
                     p.removePotionEffect(type);
                 }
             }
@@ -185,11 +185,11 @@ public class TrimEffects {
         for (PotionEffectType type : managed) {
             PotionEffect current = p.getPotionEffect(type);
             if (type.equals(desired)) {
-                if (current == null || !current.hasInfiniteDuration() || current.getAmplifier() != amplifier) {
+                if (current == null || current.getDuration() >= 0 || current.getAmplifier() != amplifier) {
                     // ambiant = true, particules = false, icône = true
-                    p.addPotionEffect(new PotionEffect(type, PotionEffect.INFINITE_DURATION, amplifier, true, false, true));
+                    p.addPotionEffect(new PotionEffect(type, PotionEffect.-1, amplifier, true, false, true));
                 }
-            } else if (current != null && current.hasInfiniteDuration()) {
+            } else if (current != null && current.getDuration() < 0) {
                 p.removePotionEffect(type);
             }
         }
