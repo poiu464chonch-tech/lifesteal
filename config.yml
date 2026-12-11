@@ -1,0 +1,65 @@
+starting-hearts: 10        # cœurs au départ (10 = 20 PV)
+max-hearts: 20
+min-hearts: 3
+eliminate-at-min: false    # true = spectateur quand le joueur tombe au minimum
+heart-item-name: "&cCœur de vie"
+
+messages:
+  stolen: "&aVous avez volé un cœur à &e%victim% &a! (%hearts% cœurs)"
+  lost: "&cVous avez perdu un cœur ! (%hearts% cœurs)"
+  eliminated: "&4Vous avez été éliminé !"
+  max-reached: "&eVous êtes au maximum de cœurs."
+  withdraw-ok: "&aVous avez retiré %n% cœur(s)."
+  withdraw-fail: "&cVous ne pouvez pas descendre sous %min% cœurs."
+  consumed: "&aVous avez gagné un cœur ! (%hearts% cœurs)"
+  revive-ok: "&a%player% a été réanimé."
+  no-permission: "&cPermission refusée."
+
+# ----------------------------------------------------------------------
+# EFFETS DE TRIMS
+# Il faut porter 4 pièces d'armure avec le MÊME motif de trim.
+# L'effet est INFINI tant que le set est porté (un seul effet à la fois).
+# Plus le motif est rare à trouver, plus l'effet est puissant.
+# ----------------------------------------------------------------------
+trim-effects:
+  enabled: true
+  check-interval-ticks: 20      # 20 ticks = 1 seconde
+
+  # Supprime les recettes qui permettent de dupliquer les modèles de trims
+  # (7 diamants + bloc + modèle). Le modèle d'amélioration en netherite n'est pas touché.
+  block-trim-duplication: true
+
+  # Matériaux de niveau II. Tous les autres matériaux donnent le niveau I.
+  # (Niveau I : fer, cuivre, résine, or, quartz, redstone, lapis)
+  level2-materials: [amethyst, emerald, diamond, netherite]
+
+  # Nombre de pièces (sur 4) en matériau de niveau II pour obtenir le niveau II.
+  level2-min-pieces: 4
+
+  # Effets, du plus faible au plus fort, avec les motifs associés.
+  # Classement d'après les taux de loot dans les structures :
+  #   Vitesse    : vex (50 %), wild (33 %), sentry (25 %), tide (20 %), coast (17 %), dune (14 %)
+  #   Résistance : eye (10 %), snout / wayfinder / raiser / shaper / host (8 %), flow, bolt (coffres d'épreuves)
+  #   Force      : rib (6,7 %), spire (6,7 %), ward (5 %), silence (1,25 %)
+  tiers:
+    speed:
+      - vex
+      - wild
+      - sentry
+      - tide
+      - coast
+      - dune
+    resistance:
+      - eye
+      - snout
+      - wayfinder
+      - raiser
+      - shaper
+      - host
+      - flow
+      - bolt
+    strength:
+      - rib
+      - spire
+      - ward
+      - silence
