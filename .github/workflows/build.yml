@@ -1,0 +1,27 @@
+name: Compiler le plugin
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Récupérer le code
+        uses: actions/checkout@v4
+
+      - name: Installer Java 25
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '25'
+
+      - name: Compiler avec Maven
+        run: mvn -B clean package
+
+      - name: Publier le .jar
+        uses: actions/upload-artifact@v4
+        with:
+          name: lifesteal-jar
+          path: target/lifesteal-1.0.0.jar
