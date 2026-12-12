@@ -31,7 +31,7 @@ trim-effects:
 
   # Matériaux de niveau II. Tous les autres matériaux donnent le niveau I.
   # (Niveau I : fer, cuivre, résine, or, quartz, redstone, lapis)
-  level2-materials: [amethyst, emerald, diamond, netherite]
+  level2-materials: [netherite]
 
   # Nombre de pièces (sur 4) en matériau de niveau II pour obtenir le niveau II.
   level2-min-pieces: 4
