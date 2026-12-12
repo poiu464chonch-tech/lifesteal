@@ -30,10 +30,9 @@ trim-effects:
   block-trim-duplication: true
 
   # Matériaux de niveau II. Tous les autres matériaux donnent le niveau I.
-  # (Niveau I : fer, cuivre, résine, or, quartz, redstone, lapis)
   level2-materials: [netherite]
 
-  # Nombre de pièces (sur 4) en matériau de niveau II pour obtenir le niveau II.
+  # Nombre de pièces (sur 4) en netherite pour obtenir le niveau II.
   level2-min-pieces: 4
 
   # Effets, du plus faible au plus fort, avec les motifs associés.
