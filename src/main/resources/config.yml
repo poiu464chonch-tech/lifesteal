@@ -23,10 +23,9 @@ messages:
 # ----------------------------------------------------------------------
 trim-effects:
   enabled: true
-  check-interval-ticks: 20      # 20 ticks = 1 seconde
+  check-interval-ticks: 20
 
-  # Supprime les recettes qui permettent de dupliquer les modèles de trims
-  # (7 diamants + bloc + modèle). Le modèle d'amélioration en netherite n'est pas touché.
+  # Supprime les recettes qui permettent de dupliquer les modèles de trims.
   block-trim-duplication: true
 
   # Matériaux de niveau II. Tous les autres matériaux donnent le niveau I.
@@ -36,10 +35,6 @@ trim-effects:
   level2-min-pieces: 4
 
   # Effets, du plus faible au plus fort, avec les motifs associés.
-  # Classement d'après les taux de loot dans les structures :
-  #   Vitesse    : vex (50 %), wild (33 %), sentry (25 %), tide (20 %), coast (17 %), dune (14 %)
-  #   Résistance : eye (10 %), snout / wayfinder / raiser / shaper / host (8 %), flow, bolt (coffres d'épreuves)
-  #   Force      : rib (6,7 %), spire (6,7 %), ward (5 %), silence (1,25 %)
   tiers:
     speed:
       - vex
